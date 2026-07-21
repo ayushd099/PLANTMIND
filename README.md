@@ -75,7 +75,7 @@ Upload industrial documents including SOPs, maintenance logs, engineering manual
 
 The AI-powered Expert Copilot allows engineers to ask questions in natural language across all uploaded industrial documents. Responses are generated using Retrieval-Augmented Generation (RAG) with citations.
 
-> *(Add screenshot when available)*
+![Copilot Search](Images/Mod-02.png)
 
 **Capabilities**
 - Natural language querying
@@ -107,8 +107,6 @@ Automatically analyzes maintenance logs to detect recurring equipment failures, 
 ## ✅ MOD-04: Compliance Intelligence
 
 Compares uploaded SOPs and safety documents against predefined industrial compliance checklists to identify missing requirements and generate compliance summaries.
-
-![Compliance Intelligence](Images/Mod-04.png)
 
 **Capabilities**
 - SOP compliance evaluation
