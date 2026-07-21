@@ -1,0 +1,257 @@
+equipment_id,equipment_name,date,failure_type,description,technician,downtime_hours,action_taken
+MTR-06,"Induction Motor, Conveyor 2",2024-01-04,Minor Alarm,False alarm triggered by sensor glitch.,S. Iyer,0.5,"Reset alarm, logged event."
+CONV-04,"Belt Conveyor, Packaging Line",2024-01-09,Software Glitch,HMI display froze momentarily.,M. Joshi,0.5,Rebooted HMI terminal.
+VLV-2214,"Control Valve, Line 14A",2024-01-10,Software Glitch,HMI display froze momentarily.,R. Sharma,0.5,Rebooted HMI terminal.
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-01-25,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+COMP-14,"Air Compressor, Line 3",2024-01-26,Housekeeping,"Oil spill near equipment base, non-critical.",A. Verma,0.5,Cleaned and inspected for leak source.
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-01-26,Minor Alarm,False alarm triggered by sensor glitch.,R. Sharma,0.5,"Reset alarm, logged event."
+TK-08,"Storage Tank, Utilities",2024-01-29,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+PUMP-114,"Transfer Pump, Feed Line 3",2024-02-11,Software Glitch,HMI display froze momentarily.,D. Bose,0.5,Rebooted HMI terminal.
+VLV-3301,"Pressure Relief Valve, Boiler House",2024-03-04,Housekeeping,"Oil spill near equipment base, non-critical.",A. Verma,0.5,Cleaned and inspected for leak source.
+MTR-19,"Induction Motor, Mixer Drive",2024-03-12,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+MTR-06,"Induction Motor, Conveyor 2",2024-03-20,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+MTR-19,"Induction Motor, Mixer Drive",2024-03-23,Software Glitch,HMI display froze momentarily.,A. Verma,0.5,Rebooted HMI terminal.
+CONV-04,"Belt Conveyor, Packaging Line",2024-03-26,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+TK-08,"Storage Tank, Utilities",2024-03-28,Minor Alarm,False alarm triggered by sensor glitch.,A. Verma,0.5,"Reset alarm, logged event."
+TK-15,"Chemical Storage Tank, Zone C",2024-04-05,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+TK-15,"Chemical Storage Tank, Zone C",2024-04-12,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+CONV-04,"Belt Conveyor, Packaging Line",2024-04-14,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-04-15,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+COMP-14,"Air Compressor, Line 3",2024-04-20,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.
+COMP-14,"Air Compressor, Line 3",2024-04-28,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-05-02,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+MTR-06,"Induction Motor, Conveyor 2",2024-05-03,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+COMP-14,"Air Compressor, Line 3",2024-05-10,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+PUMP-114,"Transfer Pump, Feed Line 3",2024-06-01,Software Glitch,HMI display froze momentarily.,K. Reddy,0.5,Rebooted HMI terminal.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-06-05,Software Glitch,HMI display froze momentarily.,A. Verma,0.5,Rebooted HMI terminal.
+BLR-02,"Boiler Unit 2, Steam Plant",2024-06-08,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+MTR-19,"Induction Motor, Mixer Drive",2024-06-10,Housekeeping,"Oil spill near equipment base, non-critical.",P. Nair,0.5,Cleaned and inspected for leak source.
+TK-08,"Storage Tank, Utilities",2024-06-11,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+MTR-06,"Induction Motor, Conveyor 2",2024-06-20,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-06-21,Bearing Failure,"Recurrence of bearing wear, grease sample showed contamination.",R. Sharma,4.5,"Replaced bearing, flushed lubrication line."
+VLV-2214,"Control Valve, Line 14A",2024-07-01,Actuator Drift,Valve position drifting from setpoint during operation.,R. Sharma,2.1,Recalibrated positioner.
+TK-15,"Chemical Storage Tank, Zone C",2024-07-01,Level Sensor Fault,Same transmitter model failed again after 5 months.,A. Verma,1.0,"Flagged vendor part quality issue, sourced alternate supplier."
+CONV-04,"Belt Conveyor, Packaging Line",2024-07-02,Belt Misalignment,Misalignment recurred under high load condition.,R. Sharma,2.1,"Tightened take-up tension, inspected idlers."
+MTR-19,"Induction Motor, Mixer Drive",2024-07-05,Overload Trip,"Third overload trip, same startup condition pattern confirmed.",S. Iyer,1.6,Escalated for VFD retrofit evaluation.
+VLV-3301,"Pressure Relief Valve, Boiler House",2024-07-05,Housekeeping,"Oil spill near equipment base, non-critical.",P. Nair,0.5,Cleaned and inspected for leak source.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-07-06,Seal Leak,Minor mechanical seal weep observed during inspection.,D. Bose,1.0,"Tightened gland packing, monitored for 48 hrs."
+TK-08,"Storage Tank, Utilities",2024-07-08,Software Glitch,HMI display froze momentarily.,A. Verma,0.5,Rebooted HMI terminal.
+CONV-04,"Belt Conveyor, Packaging Line",2024-07-12,Motor Trip,Drive motor tripped on overcurrent during jam clearance.,R. Sharma,1.1,"Cleared jam, reset breaker."
+VLV-2214,"Control Valve, Line 14A",2024-07-13,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+COMP-14,"Air Compressor, Line 3",2024-07-15,Pressure Drop,Discharge pressure below setpoint during shift.,M. Joshi,5.2,Replaced worn piston rings.
+BLR-02,"Boiler Unit 2, Steam Plant",2024-07-16,Burner Fault,Burner flame sensor intermittent fault during startup.,S. Iyer,2.0,"Cleaned flame sensor, tested ignition sequence."
+MTR-19,"Induction Motor, Mixer Drive",2024-07-22,Overload Trip,Motor tripped on overload during mixer startup under full load.,D. Bose,1.6,"Verified overload relay settings, no fault found."
+VLV-3301,"Pressure Relief Valve, Boiler House",2024-07-23,Minor Alarm,False alarm triggered by sensor glitch.,D. Bose,0.5,"Reset alarm, logged event."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-07-23,Minor Alarm,False alarm triggered by sensor glitch.,D. Bose,0.5,"Reset alarm, logged event."
+MTR-06,"Induction Motor, Conveyor 2",2024-07-24,Winding Insulation,Insulation resistance test failed during PM check.,D. Bose,4.5,"Dried windings, retested, returned to service."
+TK-15,"Chemical Storage Tank, Zone C",2024-07-25,Level Sensor Fault,Level transmitter reading erratic values.,D. Bose,1.3,Replaced transmitter probe.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-08-01,Bearing Failure,"Bearing seized during routine operation, excessive vibration noted beforehand.",R. Sharma,5.3,"Replaced bearing (generic grade 6205), realigned shaft."
+PUMP-114,"Transfer Pump, Feed Line 3",2024-08-01,Motor Overheat,Motor tripped on thermal overload during peak flow.,K. Reddy,3.4,"Cleaned motor cooling fins, checked load current."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-08-03,Bearing Failure,"Third bearing failure this year, high temperature reading prior to failure.",D. Bose,7.4,"Replaced bearing again, escalated to reliability engineer."
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-08-03,Valve Failure,"Discharge valve plate cracked, audible knocking sound.",P. Nair,7.8,Replaced valve plate assembly.
+MTR-06,"Induction Motor, Conveyor 2",2024-08-03,Software Glitch,HMI display froze momentarily.,M. Joshi,0.5,Rebooted HMI terminal.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-08-03,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-08-04,Valve Failure,Second discharge valve failure within 4 months.,R. Sharma,7.4,"Replaced valve, sent failed unit for metallurgical review."
+COMP-14,"Air Compressor, Line 3",2024-08-07,Software Glitch,HMI display froze momentarily.,R. Sharma,0.5,Rebooted HMI terminal.
+COMP-14,"Air Compressor, Line 3",2024-08-11,Routine Service,"Scheduled preventive maintenance, no issues found.",D. Bose,1.2,"Replaced air filter, checked oil level."
+PUMP-114,"Transfer Pump, Feed Line 3",2024-08-12,Housekeeping,"Oil spill near equipment base, non-critical.",A. Verma,0.5,Cleaned and inspected for leak source.
+TK-08,"Storage Tank, Utilities",2024-08-13,Software Glitch,HMI display froze momentarily.,P. Nair,0.5,Rebooted HMI terminal.
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-08-14,Vibration,High vibration alarm triggered on condition monitoring system.,D. Bose,3.4,Balanced rotating assembly.
+PUMP-114,"Transfer Pump, Feed Line 3",2024-08-16,Cavitation,"Cavitation recurred after 2 months, suction line inspected.",P. Nair,1.9,"Adjusted suction valve throttling, logged for review."
+MTR-06,"Induction Motor, Conveyor 2",2024-08-16,Bearing Noise,Grinding noise reported by line operator.,K. Reddy,3.4,Replaced motor bearing.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-08-17,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+CONV-04,"Belt Conveyor, Packaging Line",2024-08-22,Belt Misalignment,"Belt tracking off-center, edge wear visible.",S. Iyer,2.0,Realigned tracking rollers.
+VLV-2214,"Control Valve, Line 14A",2024-08-23,Actuator Drift,"Drift recurred, positioner calibration not holding.",D. Bose,3.0,Replaced positioner unit.
+PUMP-114,"Transfer Pump, Feed Line 3",2024-08-31,Cavitation,"Unusual noise from pump casing, suction pressure below spec.",K. Reddy,3.1,Cleared partial blockage in suction strainer.
+MTR-19,"Induction Motor, Mixer Drive",2024-09-03,Overload Trip,Second overload trip this quarter under similar startup conditions.,D. Bose,1.7,Adjusted soft-starter ramp profile.
+VLV-2214,"Control Valve, Line 14A",2024-09-06,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+VLV-3301,"Pressure Relief Valve, Boiler House",2024-09-22,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+COMP-14,"Air Compressor, Line 3",2024-09-23,Minor Alarm,False alarm triggered by sensor glitch.,P. Nair,0.5,"Reset alarm, logged event."
+COMP-14,"Air Compressor, Line 3",2024-09-25,Software Glitch,HMI display froze momentarily.,A. Verma,0.5,Rebooted HMI terminal.
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-09-28,Software Glitch,HMI display froze momentarily.,A. Verma,0.5,Rebooted HMI terminal.
+BLR-02,"Boiler Unit 2, Steam Plant",2024-10-01,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+BLR-02,"Boiler Unit 2, Steam Plant",2024-10-04,Housekeeping,"Oil spill near equipment base, non-critical.",S. Iyer,0.5,Cleaned and inspected for leak source.
+MTR-06,"Induction Motor, Conveyor 2",2024-10-05,Minor Alarm,False alarm triggered by sensor glitch.,S. Iyer,0.5,"Reset alarm, logged event."
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-10-10,Software Glitch,HMI display froze momentarily.,D. Bose,0.5,Rebooted HMI terminal.
+MTR-19,"Induction Motor, Mixer Drive",2024-10-11,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-10-12,Minor Alarm,False alarm triggered by sensor glitch.,P. Nair,0.5,"Reset alarm, logged event."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-10-28,Minor Alarm,False alarm triggered by sensor glitch.,A. Verma,0.5,"Reset alarm, logged event."
+VLV-2214,"Control Valve, Line 14A",2024-10-29,Software Glitch,HMI display froze momentarily.,K. Reddy,0.5,Rebooted HMI terminal.
+PUMP-114,"Transfer Pump, Feed Line 3",2024-11-03,Software Glitch,HMI display froze momentarily.,K. Reddy,0.5,Rebooted HMI terminal.
+TK-15,"Chemical Storage Tank, Zone C",2024-11-04,Software Glitch,HMI display froze momentarily.,P. Nair,0.5,Rebooted HMI terminal.
+TK-08,"Storage Tank, Utilities",2024-11-05,Software Glitch,HMI display froze momentarily.,K. Reddy,0.5,Rebooted HMI terminal.
+TK-08,"Storage Tank, Utilities",2024-11-07,Minor Alarm,False alarm triggered by sensor glitch.,S. Iyer,0.5,"Reset alarm, logged event."
+VLV-3301,"Pressure Relief Valve, Boiler House",2024-11-08,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-11-13,Software Glitch,HMI display froze momentarily.,A. Verma,0.5,Rebooted HMI terminal.
+MTR-19,"Induction Motor, Mixer Drive",2024-11-17,Software Glitch,HMI display froze momentarily.,M. Joshi,0.5,Rebooted HMI terminal.
+TK-15,"Chemical Storage Tank, Zone C",2024-11-25,Software Glitch,HMI display froze momentarily.,P. Nair,0.5,Rebooted HMI terminal.
+COMP-22,"Reciprocating Compressor, Utility Yard",2024-12-02,Housekeeping,"Oil spill near equipment base, non-critical.",S. Iyer,0.5,Cleaned and inspected for leak source.
+VLV-2214,"Control Valve, Line 14A",2024-12-04,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.
+BLR-02,"Boiler Unit 2, Steam Plant",2024-12-04,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-12-10,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+CONV-04,"Belt Conveyor, Packaging Line",2024-12-10,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+TK-08,"Storage Tank, Utilities",2024-12-18,Software Glitch,HMI display froze momentarily.,P. Nair,0.5,Rebooted HMI terminal.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-12-24,Bearing Failure,"Recurrence of bearing wear, grease sample showed contamination.",K. Reddy,4.1,"Replaced bearing, flushed lubrication line."
+PUMP-114,"Transfer Pump, Feed Line 3",2024-12-25,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+VLV-2214,"Control Valve, Line 14A",2024-12-26,Actuator Drift,Valve position drifting from setpoint during operation.,M. Joshi,2.1,Recalibrated positioner.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2024-12-31,Seal Leak,Minor mechanical seal weep observed during inspection.,D. Bose,0.8,"Tightened gland packing, monitored for 48 hrs."
+TK-15,"Chemical Storage Tank, Zone C",2025-01-02,Level Sensor Fault,Same transmitter model failed again after 5 months.,A. Verma,1.2,"Flagged vendor part quality issue, sourced alternate supplier."
+CONV-04,"Belt Conveyor, Packaging Line",2025-01-03,Belt Misalignment,Misalignment recurred under high load condition.,K. Reddy,3.1,"Tightened take-up tension, inspected idlers."
+CONV-04,"Belt Conveyor, Packaging Line",2025-01-05,Motor Trip,Drive motor tripped on overcurrent during jam clearance.,P. Nair,0.9,"Cleared jam, reset breaker."
+TK-08,"Storage Tank, Utilities",2025-01-06,Corrosion,Wall thickness reading below alert threshold at 2 inspection points.,A. Verma,0.0,"Logged for Q4 UT survey, no immediate repair."
+MTR-19,"Induction Motor, Mixer Drive",2025-01-08,Overload Trip,"Third overload trip, same startup condition pattern confirmed.",A. Verma,2.2,Escalated for VFD retrofit evaluation.
+MTR-19,"Induction Motor, Mixer Drive",2025-01-12,Overload Trip,Motor tripped on overload during mixer startup under full load.,A. Verma,1.7,"Verified overload relay settings, no fault found."
+CONV-04,"Belt Conveyor, Packaging Line",2025-01-12,Software Glitch,HMI display froze momentarily.,P. Nair,0.5,Rebooted HMI terminal.
+COMP-14,"Air Compressor, Line 3",2025-01-21,Pressure Drop,Discharge pressure below setpoint during shift.,P. Nair,4.4,Replaced worn piston rings.
+BLR-02,"Boiler Unit 2, Steam Plant",2025-01-22,Burner Fault,Burner flame sensor intermittent fault during startup.,S. Iyer,2.1,"Cleaned flame sensor, tested ignition sequence."
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-01-24,Valve Failure,"Discharge valve plate cracked, audible knocking sound.",K. Reddy,8.4,Replaced valve plate assembly.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-01-25,Bearing Failure,"Bearing seized during routine operation, excessive vibration noted beforehand.",A. Verma,3.9,"Replaced bearing (generic grade 6205), realigned shaft."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-01-25,Bearing Failure,"Third bearing failure this year, high temperature reading prior to failure.",M. Joshi,6.1,"Replaced bearing again, escalated to reliability engineer."
+TK-15,"Chemical Storage Tank, Zone C",2025-01-25,Level Sensor Fault,Level transmitter reading erratic values.,D. Bose,1.2,Replaced transmitter probe.
+COMP-14,"Air Compressor, Line 3",2025-01-27,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+COMP-14,"Air Compressor, Line 3",2025-01-29,Routine Service,"Scheduled preventive maintenance, no issues found.",A. Verma,1.2,"Replaced air filter, checked oil level."
+VLV-3301,"Pressure Relief Valve, Boiler House",2025-01-29,Set Pressure Drift,Relief valve found slightly below set pressure during annual test.,R. Sharma,2.0,"Re-set to spec, re-tested and tagged."
+MTR-06,"Induction Motor, Conveyor 2",2025-01-30,Winding Insulation,Insulation resistance test failed during PM check.,K. Reddy,4.4,"Dried windings, retested, returned to service."
+MTR-06,"Induction Motor, Conveyor 2",2025-02-02,Bearing Noise,Grinding noise reported by line operator.,R. Sharma,4.4,Replaced motor bearing.
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-02-03,Vibration,High vibration alarm triggered on condition monitoring system.,S. Iyer,3.1,Balanced rotating assembly.
+PUMP-114,"Transfer Pump, Feed Line 3",2025-02-04,Motor Overheat,Motor tripped on thermal overload during peak flow.,M. Joshi,2.8,"Cleaned motor cooling fins, checked load current."
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-02-09,Valve Failure,Second discharge valve failure within 4 months.,P. Nair,8.0,"Replaced valve, sent failed unit for metallurgical review."
+VLV-2214,"Control Valve, Line 14A",2025-02-12,Actuator Drift,"Drift recurred, positioner calibration not holding.",R. Sharma,3.4,Replaced positioner unit.
+VLV-2214,"Control Valve, Line 14A",2025-02-13,Housekeeping,"Oil spill near equipment base, non-critical.",A. Verma,0.5,Cleaned and inspected for leak source.
+BLR-02,"Boiler Unit 2, Steam Plant",2025-02-14,PRV Calibration,Pressure relief valve calibration certificate expired.,K. Reddy,0.0,Scheduled recalibration with third-party inspector.
+PUMP-114,"Transfer Pump, Feed Line 3",2025-02-22,Cavitation,"Cavitation recurred after 2 months, suction line inspected.",D. Bose,2.0,"Adjusted suction valve throttling, logged for review."
+MTR-06,"Induction Motor, Conveyor 2",2025-02-22,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+CONV-04,"Belt Conveyor, Packaging Line",2025-02-25,Belt Misalignment,"Belt tracking off-center, edge wear visible.",M. Joshi,2.3,Realigned tracking rollers.
+MTR-19,"Induction Motor, Mixer Drive",2025-02-26,Overload Trip,Second overload trip this quarter under similar startup conditions.,M. Joshi,1.4,Adjusted soft-starter ramp profile.
+PUMP-114,"Transfer Pump, Feed Line 3",2025-02-28,Cavitation,"Unusual noise from pump casing, suction pressure below spec.",K. Reddy,2.2,Cleared partial blockage in suction strainer.
+PUMP-114,"Transfer Pump, Feed Line 3",2025-02-28,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+COMP-14,"Air Compressor, Line 3",2025-03-06,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+BLR-02,"Boiler Unit 2, Steam Plant",2025-03-12,Software Glitch,HMI display froze momentarily.,D. Bose,0.5,Rebooted HMI terminal.
+MTR-19,"Induction Motor, Mixer Drive",2025-03-14,Software Glitch,HMI display froze momentarily.,M. Joshi,0.5,Rebooted HMI terminal.
+VLV-3301,"Pressure Relief Valve, Boiler House",2025-03-19,Minor Alarm,False alarm triggered by sensor glitch.,S. Iyer,0.5,"Reset alarm, logged event."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-03-22,Software Glitch,HMI display froze momentarily.,R. Sharma,0.5,Rebooted HMI terminal.
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-03-22,Housekeeping,"Oil spill near equipment base, non-critical.",P. Nair,0.5,Cleaned and inspected for leak source.
+BLR-02,"Boiler Unit 2, Steam Plant",2025-04-03,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+MTR-19,"Induction Motor, Mixer Drive",2025-04-10,Minor Alarm,False alarm triggered by sensor glitch.,S. Iyer,0.5,"Reset alarm, logged event."
+BLR-02,"Boiler Unit 2, Steam Plant",2025-04-20,Software Glitch,HMI display froze momentarily.,R. Sharma,0.5,Rebooted HMI terminal.
+TK-15,"Chemical Storage Tank, Zone C",2025-04-21,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+TK-08,"Storage Tank, Utilities",2025-04-21,Housekeeping,"Oil spill near equipment base, non-critical.",P. Nair,0.5,Cleaned and inspected for leak source.
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-05-02,Software Glitch,HMI display froze momentarily.,M. Joshi,0.5,Rebooted HMI terminal.
+TK-15,"Chemical Storage Tank, Zone C",2025-05-03,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-05-10,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+MTR-06,"Induction Motor, Conveyor 2",2025-05-15,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+BLR-02,"Boiler Unit 2, Steam Plant",2025-05-15,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.
+MTR-19,"Induction Motor, Mixer Drive",2025-06-02,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+VLV-2214,"Control Valve, Line 14A",2025-06-07,Software Glitch,HMI display froze momentarily.,R. Sharma,0.5,Rebooted HMI terminal.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-06-18,Bearing Failure,"Recurrence of bearing wear, grease sample showed contamination.",M. Joshi,5.6,"Replaced bearing, flushed lubrication line."
+TK-15,"Chemical Storage Tank, Zone C",2025-06-22,Level Sensor Fault,Same transmitter model failed again after 5 months.,A. Verma,1.0,"Flagged vendor part quality issue, sourced alternate supplier."
+MTR-19,"Induction Motor, Mixer Drive",2025-06-27,Overload Trip,"Third overload trip, same startup condition pattern confirmed.",R. Sharma,2.3,Escalated for VFD retrofit evaluation.
+VLV-2214,"Control Valve, Line 14A",2025-07-01,Actuator Drift,Valve position drifting from setpoint during operation.,A. Verma,2.3,Recalibrated positioner.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-07-03,Seal Leak,Minor mechanical seal weep observed during inspection.,K. Reddy,0.9,"Tightened gland packing, monitored for 48 hrs."
+CONV-04,"Belt Conveyor, Packaging Line",2025-07-08,Belt Misalignment,Misalignment recurred under high load condition.,A. Verma,2.1,"Tightened take-up tension, inspected idlers."
+CONV-04,"Belt Conveyor, Packaging Line",2025-07-12,Motor Trip,Drive motor tripped on overcurrent during jam clearance.,A. Verma,1.1,"Cleared jam, reset breaker."
+BLR-02,"Boiler Unit 2, Steam Plant",2025-07-13,Burner Fault,Burner flame sensor intermittent fault during startup.,R. Sharma,2.1,"Cleaned flame sensor, tested ignition sequence."
+COMP-14,"Air Compressor, Line 3",2025-07-14,Pressure Drop,Discharge pressure below setpoint during shift.,A. Verma,5.9,Replaced worn piston rings.
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-07-14,Valve Failure,"Discharge valve plate cracked, audible knocking sound.",D. Bose,6.8,Replaced valve plate assembly.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-07-17,Bearing Failure,"Bearing seized during routine operation, excessive vibration noted beforehand.",M. Joshi,5.3,"Replaced bearing (generic grade 6205), realigned shaft."
+MTR-19,"Induction Motor, Mixer Drive",2025-07-18,Overload Trip,Motor tripped on overload during mixer startup under full load.,A. Verma,1.4,"Verified overload relay settings, no fault found."
+BLR-02,"Boiler Unit 2, Steam Plant",2025-07-18,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-07-22,Bearing Failure,"Third bearing failure this year, high temperature reading prior to failure.",A. Verma,5.4,"Replaced bearing again, escalated to reliability engineer."
+MTR-06,"Induction Motor, Conveyor 2",2025-07-23,Winding Insulation,Insulation resistance test failed during PM check.,S. Iyer,4.7,"Dried windings, retested, returned to service."
+BLR-02,"Boiler Unit 2, Steam Plant",2025-07-23,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+CONV-04,"Belt Conveyor, Packaging Line",2025-07-26,Software Glitch,HMI display froze momentarily.,K. Reddy,0.5,Rebooted HMI terminal.
+COMP-14,"Air Compressor, Line 3",2025-07-28,Routine Service,"Scheduled preventive maintenance, no issues found.",P. Nair,0.9,"Replaced air filter, checked oil level."
+MTR-06,"Induction Motor, Conveyor 2",2025-07-31,Bearing Noise,Grinding noise reported by line operator.,A. Verma,2.9,Replaced motor bearing.
+TK-15,"Chemical Storage Tank, Zone C",2025-07-31,Level Sensor Fault,Level transmitter reading erratic values.,R. Sharma,0.8,Replaced transmitter probe.
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-08-06,Vibration,High vibration alarm triggered on condition monitoring system.,R. Sharma,3.8,Balanced rotating assembly.
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-08-06,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.
+PUMP-114,"Transfer Pump, Feed Line 3",2025-08-07,Motor Overheat,Motor tripped on thermal overload during peak flow.,P. Nair,2.8,"Cleaned motor cooling fins, checked load current."
+VLV-2214,"Control Valve, Line 14A",2025-08-12,Actuator Drift,"Drift recurred, positioner calibration not holding.",P. Nair,3.0,Replaced positioner unit.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-08-12,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-08-15,Valve Failure,Second discharge valve failure within 4 months.,D. Bose,9.5,"Replaced valve, sent failed unit for metallurgical review."
+MTR-06,"Induction Motor, Conveyor 2",2025-08-17,Minor Alarm,False alarm triggered by sensor glitch.,S. Iyer,0.5,"Reset alarm, logged event."
+CONV-04,"Belt Conveyor, Packaging Line",2025-08-18,Belt Misalignment,"Belt tracking off-center, edge wear visible.",A. Verma,1.9,Realigned tracking rollers.
+PUMP-114,"Transfer Pump, Feed Line 3",2025-08-19,Cavitation,"Unusual noise from pump casing, suction pressure below spec.",R. Sharma,2.8,Cleared partial blockage in suction strainer.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-08-19,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.
+PUMP-114,"Transfer Pump, Feed Line 3",2025-08-22,Cavitation,"Cavitation recurred after 2 months, suction line inspected.",S. Iyer,1.8,"Adjusted suction valve throttling, logged for review."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-08-29,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-09-02,Minor Alarm,False alarm triggered by sensor glitch.,P. Nair,0.5,"Reset alarm, logged event."
+MTR-19,"Induction Motor, Mixer Drive",2025-09-04,Overload Trip,Second overload trip this quarter under similar startup conditions.,S. Iyer,1.5,Adjusted soft-starter ramp profile.
+MTR-06,"Induction Motor, Conveyor 2",2025-09-06,Software Glitch,HMI display froze momentarily.,D. Bose,0.5,Rebooted HMI terminal.
+COMP-22,"Reciprocating Compressor, Utility Yard",2025-09-17,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+MTR-19,"Induction Motor, Mixer Drive",2025-09-19,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+CONV-04,"Belt Conveyor, Packaging Line",2025-09-22,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+TK-08,"Storage Tank, Utilities",2025-09-27,Housekeeping,"Oil spill near equipment base, non-critical.",M. Joshi,0.5,Cleaned and inspected for leak source.
+VLV-3301,"Pressure Relief Valve, Boiler House",2025-09-29,Minor Alarm,False alarm triggered by sensor glitch.,K. Reddy,0.5,"Reset alarm, logged event."
+TK-08,"Storage Tank, Utilities",2025-10-03,Housekeeping,"Oil spill near equipment base, non-critical.",A. Verma,0.5,Cleaned and inspected for leak source.
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-10-11,Minor Alarm,False alarm triggered by sensor glitch.,P. Nair,0.5,"Reset alarm, logged event."
+BLR-02,"Boiler Unit 2, Steam Plant",2025-11-05,Minor Alarm,False alarm triggered by sensor glitch.,R. Sharma,0.5,"Reset alarm, logged event."
+TK-08,"Storage Tank, Utilities",2025-11-10,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+MTR-06,"Induction Motor, Conveyor 2",2025-11-10,Software Glitch,HMI display froze momentarily.,M. Joshi,0.5,Rebooted HMI terminal.
+COMP-14,"Air Compressor, Line 3",2025-11-16,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+BLR-02,"Boiler Unit 2, Steam Plant",2025-11-17,Software Glitch,HMI display froze momentarily.,A. Verma,0.5,Rebooted HMI terminal.
+VLV-3301,"Pressure Relief Valve, Boiler House",2025-11-22,Housekeeping,"Oil spill near equipment base, non-critical.",A. Verma,0.5,Cleaned and inspected for leak source.
+TK-08,"Storage Tank, Utilities",2025-11-26,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+MTR-19,"Induction Motor, Mixer Drive",2025-12-04,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+TK-08,"Storage Tank, Utilities",2025-12-04,Software Glitch,HMI display froze momentarily.,M. Joshi,0.5,Rebooted HMI terminal.
+COMP-14,"Air Compressor, Line 3",2025-12-05,Software Glitch,HMI display froze momentarily.,R. Sharma,0.5,Rebooted HMI terminal.
+PUMP-114,"Transfer Pump, Feed Line 3",2025-12-08,Software Glitch,HMI display froze momentarily.,D. Bose,0.5,Rebooted HMI terminal.
+MTR-19,"Induction Motor, Mixer Drive",2025-12-15,Overload Trip,"Third overload trip, same startup condition pattern confirmed.",A. Verma,1.7,Escalated for VFD retrofit evaluation.
+TK-15,"Chemical Storage Tank, Zone C",2025-12-21,Level Sensor Fault,Same transmitter model failed again after 5 months.,S. Iyer,1.3,"Flagged vendor part quality issue, sourced alternate supplier."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2025-12-22,Bearing Failure,"Recurrence of bearing wear, grease sample showed contamination.",P. Nair,4.6,"Replaced bearing, flushed lubrication line."
+CONV-04,"Belt Conveyor, Packaging Line",2025-12-25,Housekeeping,"Oil spill near equipment base, non-critical.",A. Verma,0.5,Cleaned and inspected for leak source.
+TK-08,"Storage Tank, Utilities",2025-12-26,Corrosion,Wall thickness reading below alert threshold at 2 inspection points.,P. Nair,0.0,"Logged for Q4 UT survey, no immediate repair."
+CONV-04,"Belt Conveyor, Packaging Line",2025-12-30,Motor Trip,Drive motor tripped on overcurrent during jam clearance.,K. Reddy,0.8,"Cleared jam, reset breaker."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2026-01-01,Seal Leak,Minor mechanical seal weep observed during inspection.,R. Sharma,1.1,"Tightened gland packing, monitored for 48 hrs."
+VLV-2214,"Control Valve, Line 14A",2026-01-02,Housekeeping,"Oil spill near equipment base, non-critical.",A. Verma,0.5,Cleaned and inspected for leak source.
+VLV-2214,"Control Valve, Line 14A",2026-01-05,Actuator Drift,Valve position drifting from setpoint during operation.,K. Reddy,2.1,Recalibrated positioner.
+TK-15,"Chemical Storage Tank, Zone C",2026-01-05,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+TK-15,"Chemical Storage Tank, Zone C",2026-01-05,Software Glitch,HMI display froze momentarily.,R. Sharma,0.5,Rebooted HMI terminal.
+CONV-04,"Belt Conveyor, Packaging Line",2026-01-10,Belt Misalignment,Misalignment recurred under high load condition.,R. Sharma,3.1,"Tightened take-up tension, inspected idlers."
+CONV-04,"Belt Conveyor, Packaging Line",2026-01-11,Housekeeping,"Oil spill near equipment base, non-critical.",A. Verma,0.5,Cleaned and inspected for leak source.
+COMP-14,"Air Compressor, Line 3",2026-01-17,Pressure Drop,Discharge pressure below setpoint during shift.,S. Iyer,5.9,Replaced worn piston rings.
+BLR-02,"Boiler Unit 2, Steam Plant",2026-01-17,Burner Fault,Burner flame sensor intermittent fault during startup.,R. Sharma,1.7,"Cleaned flame sensor, tested ignition sequence."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2026-01-18,Bearing Failure,"Third bearing failure this year, high temperature reading prior to failure.",R. Sharma,5.1,"Replaced bearing again, escalated to reliability engineer."
+PUMP-201,"Centrifugal Pump, Zone B Utilities",2026-01-20,Bearing Failure,"Bearing seized during routine operation, excessive vibration noted beforehand.",R. Sharma,4.9,"Replaced bearing (generic grade 6205), realigned shaft."
+COMP-14,"Air Compressor, Line 3",2026-01-20,Routine Service,"Scheduled preventive maintenance, no issues found.",K. Reddy,1.2,"Replaced air filter, checked oil level."
+COMP-22,"Reciprocating Compressor, Utility Yard",2026-01-20,Valve Failure,"Discharge valve plate cracked, audible knocking sound.",A. Verma,9.6,Replaced valve plate assembly.
+VLV-2214,"Control Valve, Line 14A",2026-01-21,Minor Alarm,False alarm triggered by sensor glitch.,K. Reddy,0.5,"Reset alarm, logged event."
+MTR-19,"Induction Motor, Mixer Drive",2026-01-23,Overload Trip,Motor tripped on overload during mixer startup under full load.,P. Nair,1.9,"Verified overload relay settings, no fault found."
+VLV-3301,"Pressure Relief Valve, Boiler House",2026-01-24,Set Pressure Drift,Relief valve found slightly below set pressure during annual test.,D. Bose,2.5,"Re-set to spec, re-tested and tagged."
+MTR-06,"Induction Motor, Conveyor 2",2026-01-26,Winding Insulation,Insulation resistance test failed during PM check.,D. Bose,5.0,"Dried windings, retested, returned to service."
+VLV-2214,"Control Valve, Line 14A",2026-01-30,Actuator Drift,"Drift recurred, positioner calibration not holding.",M. Joshi,3.4,Replaced positioner unit.
+COMP-22,"Reciprocating Compressor, Utility Yard",2026-01-31,Vibration,High vibration alarm triggered on condition monitoring system.,K. Reddy,3.5,Balanced rotating assembly.
+TK-15,"Chemical Storage Tank, Zone C",2026-02-03,Level Sensor Fault,Level transmitter reading erratic values.,D. Bose,0.8,Replaced transmitter probe.
+COMP-22,"Reciprocating Compressor, Utility Yard",2026-02-04,Valve Failure,Second discharge valve failure within 4 months.,M. Joshi,9.3,"Replaced valve, sent failed unit for metallurgical review."
+MTR-06,"Induction Motor, Conveyor 2",2026-02-04,Bearing Noise,Grinding noise reported by line operator.,R. Sharma,2.9,Replaced motor bearing.
+VLV-2214,"Control Valve, Line 14A",2026-02-04,Software Glitch,HMI display froze momentarily.,M. Joshi,0.5,Rebooted HMI terminal.
+CONV-04,"Belt Conveyor, Packaging Line",2026-02-05,Belt Misalignment,"Belt tracking off-center, edge wear visible.",K. Reddy,2.3,Realigned tracking rollers.
+VLV-2214,"Control Valve, Line 14A",2026-02-05,Software Glitch,HMI display froze momentarily.,A. Verma,0.5,Rebooted HMI terminal.
+VLV-3301,"Pressure Relief Valve, Boiler House",2026-02-06,Minor Alarm,False alarm triggered by sensor glitch.,K. Reddy,0.5,"Reset alarm, logged event."
+BLR-02,"Boiler Unit 2, Steam Plant",2026-02-07,PRV Calibration,Pressure relief valve calibration certificate expired.,A. Verma,0.0,Scheduled recalibration with third-party inspector.
+MTR-19,"Induction Motor, Mixer Drive",2026-02-10,Housekeeping,"Oil spill near equipment base, non-critical.",P. Nair,0.5,Cleaned and inspected for leak source.
+PUMP-114,"Transfer Pump, Feed Line 3",2026-02-13,Motor Overheat,Motor tripped on thermal overload during peak flow.,M. Joshi,3.2,"Cleaned motor cooling fins, checked load current."
+PUMP-114,"Transfer Pump, Feed Line 3",2026-02-14,Cavitation,"Unusual noise from pump casing, suction pressure below spec.",R. Sharma,3.1,Cleared partial blockage in suction strainer.
+PUMP-114,"Transfer Pump, Feed Line 3",2026-02-16,Cavitation,"Cavitation recurred after 2 months, suction line inspected.",M. Joshi,2.5,"Adjusted suction valve throttling, logged for review."
+BLR-02,"Boiler Unit 2, Steam Plant",2026-02-17,Software Glitch,HMI display froze momentarily.,K. Reddy,0.5,Rebooted HMI terminal.
+VLV-2214,"Control Valve, Line 14A",2026-02-27,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.
+MTR-19,"Induction Motor, Mixer Drive",2026-03-09,Overload Trip,Second overload trip this quarter under similar startup conditions.,P. Nair,1.3,Adjusted soft-starter ramp profile.
+BLR-02,"Boiler Unit 2, Steam Plant",2026-03-12,Housekeeping,"Oil spill near equipment base, non-critical.",P. Nair,0.5,Cleaned and inspected for leak source.
+PUMP-114,"Transfer Pump, Feed Line 3",2026-03-12,Software Glitch,HMI display froze momentarily.,R. Sharma,0.5,Rebooted HMI terminal.
+COMP-22,"Reciprocating Compressor, Utility Yard",2026-03-15,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.
+MTR-19,"Induction Motor, Mixer Drive",2026-03-16,Software Glitch,HMI display froze momentarily.,S. Iyer,0.5,Rebooted HMI terminal.
+MTR-06,"Induction Motor, Conveyor 2",2026-03-17,Minor Alarm,False alarm triggered by sensor glitch.,M. Joshi,0.5,"Reset alarm, logged event."
+TK-08,"Storage Tank, Utilities",2026-03-23,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+MTR-06,"Induction Motor, Conveyor 2",2026-03-26,Housekeeping,"Oil spill near equipment base, non-critical.",D. Bose,0.5,Cleaned and inspected for leak source.
+COMP-22,"Reciprocating Compressor, Utility Yard",2026-03-27,Housekeeping,"Oil spill near equipment base, non-critical.",S. Iyer,0.5,Cleaned and inspected for leak source.
+VLV-3301,"Pressure Relief Valve, Boiler House",2026-03-31,Minor Alarm,False alarm triggered by sensor glitch.,P. Nair,0.5,"Reset alarm, logged event."
+CONV-04,"Belt Conveyor, Packaging Line",2026-04-10,Software Glitch,HMI display froze momentarily.,A. Verma,0.5,Rebooted HMI terminal.
+VLV-2214,"Control Valve, Line 14A",2026-05-04,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+TK-08,"Storage Tank, Utilities",2026-05-18,Minor Alarm,False alarm triggered by sensor glitch.,R. Sharma,0.5,"Reset alarm, logged event."
+MTR-19,"Induction Motor, Mixer Drive",2026-05-19,Minor Alarm,False alarm triggered by sensor glitch.,P. Nair,0.5,"Reset alarm, logged event."
+BLR-02,"Boiler Unit 2, Steam Plant",2026-05-27,Minor Alarm,False alarm triggered by sensor glitch.,D. Bose,0.5,"Reset alarm, logged event."
+COMP-14,"Air Compressor, Line 3",2026-06-04,Minor Alarm,False alarm triggered by sensor glitch.,A. Verma,0.5,"Reset alarm, logged event."
+VLV-2214,"Control Valve, Line 14A",2026-06-06,Minor Alarm,False alarm triggered by sensor glitch.,P. Nair,0.5,"Reset alarm, logged event."
+PUMP-114,"Transfer Pump, Feed Line 3",2026-06-12,Housekeeping,"Oil spill near equipment base, non-critical.",R. Sharma,0.5,Cleaned and inspected for leak source.
+MTR-19,"Induction Motor, Mixer Drive",2026-06-19,Minor Alarm,False alarm triggered by sensor glitch.,A. Verma,0.5,"Reset alarm, logged event."
+MTR-19,"Induction Motor, Mixer Drive",2026-06-20,Housekeeping,"Oil spill near equipment base, non-critical.",K. Reddy,0.5,Cleaned and inspected for leak source.

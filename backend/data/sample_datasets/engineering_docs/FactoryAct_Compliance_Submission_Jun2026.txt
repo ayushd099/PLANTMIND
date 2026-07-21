@@ -1,0 +1,15 @@
+Regulatory Submission Summary
+Reference: Factory Act Section 21 - Boiler House Periodic Safety Audit
+Submission Window: Due 30-Jun-2026
+
+Scope: Annual safety audit covering pressure vessel certification, relief valve
+calibration records, and boiler operator competency certificates for the Steam Plant
+(Equipment BLR-02).
+
+Status: Audit evidence package is being compiled. Pressure relief valve calibration
+certificate for BLR-02 (VLV-3301) is currently outstanding - recalibration was scheduled
+following the last inspection but the certificate has not yet been received from the
+third-party inspection agency.
+
+Action Required: Follow up with inspection agency and obtain signed calibration
+certificate before the submission deadline to avoid a compliance gap finding.

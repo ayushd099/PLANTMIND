@@ -1,0 +1,11 @@
+Internal Reference Note - OISD-STD-118 Storage Tank Guidelines
+
+OISD-STD-118 requires periodic corrosion monitoring for atmospheric and low-pressure
+storage tanks in the utility and process areas. For tanks storing utility water or mild
+chemicals, a minimum of one ultrasonic thickness survey every 6 months is required, with
+full internal inspection every 5 years or sooner if corrosion trends indicate accelerated
+wall loss.
+
+Tanks flagged with a corrosion rate above 0.3mm/year should be moved to a 3-month
+monitoring cadence until the trend stabilizes. TK-08 currently falls into this category
+based on the Q2 2026 inspection report and should be prioritized accordingly.

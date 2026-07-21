@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(63, 167, 214, 0.06), transparent),
+      #12151a;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: #f2a93b;
+    color: #12151a;
+  }
+}
+
+@layer components {
+  .bp-panel {
+    @apply relative border border-border bg-panel;
+  }
+  .bp-panel::before,
+  .bp-panel::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border: 1px solid #f2a93b;
+    opacity: 0.55;
+  }
+  .bp-panel::before {
+    top: -1px;
+    left: -1px;
+    border-right: none;
+    border-bottom: none;
+  }
+  .bp-panel::after {
+    bottom: -1px;
+    right: -1px;
+    border-left: none;
+    border-top: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #191d23;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a424c;
+}

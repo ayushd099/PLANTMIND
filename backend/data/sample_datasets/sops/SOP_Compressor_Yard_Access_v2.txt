@@ -1,0 +1,17 @@
+OPERATING PROCEDURE
+Compressor Yard - Routine Maintenance Access
+Rev 2
+
+Purpose: This document describes access procedure for compressor yard maintenance.
+
+PPE: Technicians must wear safety helmet and hand gloves while working in the yard.
+
+Electrical: Only qualified electrician may work near the compressor control panel.
+Live wire hazards exist near the main breaker - use caution.
+
+Machine Guarding: Do not remove machine guards on rotating equipment while running.
+Pinch point hazards exist near the belt drive.
+
+Reporting: Any incident should be reported to the shift supervisor via the control room.
+
+Prepared by: Maintenance Dept, effective date not specified.

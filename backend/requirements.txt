@@ -1,0 +1,37 @@
+# ============================================================================
+# PLANTMIND backend requirements
+# Tested: Windows 11, Python 3.11.9, fresh venv, pip install -r requirements.txt
+# No LangChain / FAISS / sentence-transformers / torch -- see README "Why TF-IDF"
+# for why these were replaced. This set has NO cross-package version pinning
+# conflicts and installs in under a minute on a clean machine.
+# ============================================================================
+
+# --- Web framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+
+# --- Data / validation ---
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+sqlalchemy==2.0.36
+
+# --- Document processing ---
+pypdf==5.1.0
+python-docx==1.1.2
+pytesseract==0.3.13
+pdf2image==1.17.0
+Pillow==10.4.0
+pandas==2.2.3
+
+# --- Lightweight retrieval (replaces LangChain + FAISS + sentence-transformers) ---
+scikit-learn==1.5.2
+numpy==1.26.4
+scipy==1.13.1
+
+# --- Gemini (direct SDK, no LangChain wrapper) ---
+google-generativeai==0.8.3
+
+# --- Utils ---
+aiofiles==24.1.0

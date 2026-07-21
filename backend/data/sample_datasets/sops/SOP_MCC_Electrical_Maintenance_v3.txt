@@ -1,0 +1,18 @@
+MAINTENANCE PROCEDURE
+Document: SOP-ELEC-007 | Motor Control Center (MCC) Maintenance
+Rev. 3 | Prepared by: Electrical Maintenance | Effective Date: 2025-11-01
+
+1. Before any work on the MCC, lockout-tagout (LOTO) must be applied to the incoming
+   breaker and verified with a voltage tester before touching any component.
+
+2. Arc flash PPE category 2 (face shield, arc-rated gloves, hard hat) is required for
+   any work inside an energized panel.
+
+3. Only a qualified electrician may open panel doors on live sections.
+
+4. In case of electrical emergency, contact the control room immediately using the
+   emergency contact list posted on the MCC room door. Nearest fire extinguisher
+   (CO2 type, suitable for electrical fires) is located at the room entrance.
+
+5. All isolation work must be documented in the isolation register with approver
+   signature before re-energizing.

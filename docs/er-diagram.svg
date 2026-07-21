@@ -1,0 +1,112 @@
+<svg viewBox="0 0 1200 820" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, monospace">
+  <rect width="1200" height="820" fill="#12151A"/>
+  <text x="30" y="35" fill="#F2A93B" font-size="13" letter-spacing="2">PLANTMIND — ENTITY RELATIONSHIP DIAGRAM (SQLite)</text>
+
+  <!-- documents -->
+  <g>
+    <rect x="30" y="70" width="270" height="230" fill="#191D23" stroke="#F2A93B" stroke-width="1.5"/>
+    <rect x="30" y="70" width="270" height="28" fill="#1F242B"/>
+    <text x="45" y="89" fill="#F2A93B" font-size="12" font-weight="bold">documents</text>
+    <text x="45" y="115" fill="#ECE9E2" font-size="10">id (PK) : string</text>
+    <text x="45" y="132" fill="#8B9099" font-size="10">filename, stored_path</text>
+    <text x="45" y="149" fill="#8B9099" font-size="10">doc_type, category, status</text>
+    <text x="45" y="166" fill="#8B9099" font-size="10">file_size_kb, page_count</text>
+    <text x="45" y="183" fill="#8B9099" font-size="10">char_count, chunk_count</text>
+    <text x="45" y="200" fill="#8B9099" font-size="10">ocr_used, error_message</text>
+    <text x="45" y="217" fill="#8B9099" font-size="10">extracted_text_preview</text>
+    <text x="45" y="234" fill="#8B9099" font-size="10">uploaded_at, processed_at</text>
+  </g>
+
+  <!-- document_chunks -->
+  <g>
+    <rect x="360" y="70" width="270" height="150" fill="#191D23" stroke="#3A424C"/>
+    <rect x="360" y="70" width="270" height="28" fill="#1F242B"/>
+    <text x="375" y="89" fill="#3FA7D6" font-size="12" font-weight="bold">document_chunks</text>
+    <text x="375" y="115" fill="#ECE9E2" font-size="10">id (PK) : string</text>
+    <text x="375" y="132" fill="#8B9099" font-size="10">document_id (FK → documents.id)</text>
+    <text x="375" y="149" fill="#8B9099" font-size="10">vector_id, chunk_index</text>
+    <text x="375" y="166" fill="#8B9099" font-size="10">content : text</text>
+  </g>
+  <line x1="300" y1="150" x2="360" y2="150" stroke="#3A424C" stroke-width="1.5"/>
+  <text x="305" y="145" fill="#565D66" font-size="9">1:N</text>
+
+  <!-- maintenance_log_entries -->
+  <g>
+    <rect x="30" y="330" width="270" height="190" fill="#191D23" stroke="#6FCF97"/>
+    <rect x="30" y="330" width="270" height="28" fill="#1F242B"/>
+    <text x="45" y="349" fill="#6FCF97" font-size="12" font-weight="bold">maintenance_log_entries</text>
+    <text x="45" y="375" fill="#ECE9E2" font-size="10">id (PK) : string</text>
+    <text x="45" y="392" fill="#8B9099" font-size="10">document_id (FK → documents.id)</text>
+    <text x="45" y="409" fill="#8B9099" font-size="10">equipment_id, equipment_name</text>
+    <text x="45" y="426" fill="#8B9099" font-size="10">log_date, failure_type</text>
+    <text x="45" y="443" fill="#8B9099" font-size="10">description, technician</text>
+    <text x="45" y="460" fill="#8B9099" font-size="10">downtime_hours, action_taken</text>
+  </g>
+  <line x1="165" y1="300" x2="165" y2="330" stroke="#3A424C" stroke-width="1.5"/>
+  <text x="170" y="320" fill="#565D66" font-size="9">1:N</text>
+
+  <!-- failure_patterns -->
+  <g>
+    <rect x="360" y="330" width="270" height="230" fill="#191D23" stroke="#3A424C"/>
+    <rect x="360" y="330" width="270" height="28" fill="#1F242B"/>
+    <text x="375" y="349" fill="#6FCF97" font-size="12" font-weight="bold">failure_patterns</text>
+    <text x="375" y="375" fill="#ECE9E2" font-size="10">id (PK) : string</text>
+    <text x="375" y="392" fill="#8B9099" font-size="10">equipment_id, equipment_name</text>
+    <text x="375" y="409" fill="#8B9099" font-size="10">failure_type, severity</text>
+    <text x="375" y="426" fill="#8B9099" font-size="10">occurrence_count</text>
+    <text x="375" y="443" fill="#8B9099" font-size="10">total_downtime_hours</text>
+    <text x="375" y="460" fill="#8B9099" font-size="10">avg_days_between_failures</text>
+    <text x="375" y="477" fill="#8B9099" font-size="10">root_cause, recommendation</text>
+    <text x="375" y="494" fill="#8B9099" font-size="10">ai_generated : bool</text>
+    <text x="375" y="511" fill="#8B9099" font-size="10">first_seen, last_seen</text>
+  </g>
+  <text x="640" y="440" fill="#565D66" font-size="9">derived from ↑ (grouped, not FK)</text>
+
+  <!-- compliance_reports -->
+  <g>
+    <rect x="690" y="70" width="270" height="190" fill="#191D23" stroke="#E5636B"/>
+    <rect x="690" y="70" width="270" height="28" fill="#1F242B"/>
+    <text x="705" y="89" fill="#E5636B" font-size="12" font-weight="bold">compliance_reports</text>
+    <text x="705" y="115" fill="#ECE9E2" font-size="10">id (PK) : string</text>
+    <text x="705" y="132" fill="#8B9099" font-size="10">document_id (FK → documents.id)</text>
+    <text x="705" y="149" fill="#8B9099" font-size="10">checklist_name</text>
+    <text x="705" y="166" fill="#8B9099" font-size="10">compliance_score, total_items</text>
+    <text x="705" y="183" fill="#8B9099" font-size="10">items_present, items_missing</text>
+    <text x="705" y="200" fill="#8B9099" font-size="10">ai_summary : text</text>
+    <text x="705" y="217" fill="#8B9099" font-size="10">created_at</text>
+  </g>
+  <line x1="630" y1="150" x2="690" y2="150" stroke="#3A424C" stroke-width="1.5"/>
+  <text x="640" y="145" fill="#565D66" font-size="9">1:N</text>
+
+  <!-- compliance_item_results -->
+  <g>
+    <rect x="1000" y="70" width="170" height="230" fill="#191D23" stroke="#3A424C"/>
+    <rect x="1000" y="70" width="170" height="28" fill="#1F242B"/>
+    <text x="1012" y="89" fill="#E5636B" font-size="11" font-weight="bold">compliance_item_results</text>
+    <text x="1012" y="115" fill="#ECE9E2" font-size="9">id (PK)</text>
+    <text x="1012" y="132" fill="#8B9099" font-size="9">report_id (FK)</text>
+    <text x="1012" y="149" fill="#8B9099" font-size="9">category</text>
+    <text x="1012" y="166" fill="#8B9099" font-size="9">requirement</text>
+    <text x="1012" y="183" fill="#8B9099" font-size="9">is_present : bool</text>
+    <text x="1012" y="200" fill="#8B9099" font-size="9">confidence : float</text>
+    <text x="1012" y="217" fill="#8B9099" font-size="9">evidence_snippet</text>
+    <text x="1012" y="234" fill="#8B9099" font-size="9">severity_if_missing</text>
+  </g>
+  <line x1="960" y1="150" x2="1000" y2="150" stroke="#3A424C" stroke-width="1.5"/>
+  <text x="965" y="145" fill="#565D66" font-size="9">1:N</text>
+
+  <!-- chat_messages -->
+  <g>
+    <rect x="690" y="330" width="270" height="170" fill="#191D23" stroke="#3A424C"/>
+    <rect x="690" y="330" width="270" height="28" fill="#1F242B"/>
+    <text x="705" y="349" fill="#3FA7D6" font-size="12" font-weight="bold">chat_messages</text>
+    <text x="705" y="375" fill="#ECE9E2" font-size="10">id (PK) : string</text>
+    <text x="705" y="392" fill="#8B9099" font-size="10">session_id : string (indexed)</text>
+    <text x="705" y="409" fill="#8B9099" font-size="10">role : user | assistant</text>
+    <text x="705" y="426" fill="#8B9099" font-size="10">content, citations_json</text>
+    <text x="705" y="443" fill="#8B9099" font-size="10">confidence, created_at</text>
+  </g>
+  <text x="700" y="320" fill="#565D66" font-size="9">references documents via citations_json (not FK)</text>
+
+  <text x="30" y="620" fill="#565D66" font-size="10">Legend:  ── solid = foreign-key relationship   ·   PK = primary key   ·   FK = foreign key</text>
+</svg>

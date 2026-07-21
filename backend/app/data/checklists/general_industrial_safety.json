@@ -1,0 +1,102 @@
+{
+  "name": "general_industrial_safety",
+  "display_name": "General Industrial Safety & SOP Checklist",
+  "items": [
+    {
+      "category": "PPE",
+      "requirement": "Mandatory Personal Protective Equipment (PPE) is specified for the task",
+      "keywords": ["ppe", "personal protective equipment", "safety helmet", "hard hat", "gloves", "safety goggles", "ear protection", "respirator"],
+      "severity_if_missing": "high"
+    },
+    {
+      "category": "PPE",
+      "requirement": "Footwear / hand protection requirements are stated",
+      "keywords": ["safety shoes", "steel-toe", "safety boots", "hand gloves", "protective footwear"],
+      "severity_if_missing": "medium"
+    },
+    {
+      "category": "Fire Safety",
+      "requirement": "Fire extinguisher location or fire-fighting equipment is referenced",
+      "keywords": ["fire extinguisher", "fire fighting", "firefighting", "fire hydrant", "fire alarm"],
+      "severity_if_missing": "high"
+    },
+    {
+      "category": "Fire Safety",
+      "requirement": "Hot work / spark-generating activity precautions are covered",
+      "keywords": ["hot work permit", "welding precaution", "spark", "flammable material", "fire watch"],
+      "severity_if_missing": "medium"
+    },
+    {
+      "category": "Confined Space",
+      "requirement": "Confined space entry procedure or permit system is described",
+      "keywords": ["confined space", "entry permit", "gas test", "atmospheric testing", "oxygen level"],
+      "severity_if_missing": "critical"
+    },
+    {
+      "category": "Electrical Safety",
+      "requirement": "Lockout-Tagout (LOTO) procedure is referenced",
+      "keywords": ["lockout", "tagout", "loto", "isolation procedure", "de-energize", "de-energise"],
+      "severity_if_missing": "critical"
+    },
+    {
+      "category": "Electrical Safety",
+      "requirement": "Electrical hazard warning or qualified-personnel requirement is stated",
+      "keywords": ["electrical hazard", "qualified electrician", "live wire", "high voltage", "arc flash"],
+      "severity_if_missing": "high"
+    },
+    {
+      "category": "Emergency Response",
+      "requirement": "Emergency contact numbers or escalation procedure is included",
+      "keywords": ["emergency contact", "emergency number", "escalation procedure", "incident reporting", "control room"],
+      "severity_if_missing": "high"
+    },
+    {
+      "category": "Emergency Response",
+      "requirement": "Evacuation procedure or assembly point is described",
+      "keywords": ["evacuation", "assembly point", "muster point", "emergency exit"],
+      "severity_if_missing": "medium"
+    },
+    {
+      "category": "Emergency Response",
+      "requirement": "First aid procedure or first-aider contact is mentioned",
+      "keywords": ["first aid", "first-aider", "medical emergency", "injury reporting"],
+      "severity_if_missing": "medium"
+    },
+    {
+      "category": "Chemical Handling",
+      "requirement": "Material Safety Data Sheet (MSDS/SDS) reference is included",
+      "keywords": ["msds", "sds", "material safety data sheet", "safety data sheet", "chemical hazard"],
+      "severity_if_missing": "high"
+    },
+    {
+      "category": "Chemical Handling",
+      "requirement": "Spill containment or disposal procedure is described",
+      "keywords": ["spill", "containment", "disposal procedure", "hazardous waste"],
+      "severity_if_missing": "medium"
+    },
+    {
+      "category": "Machine Guarding",
+      "requirement": "Machine guarding / moving-parts hazard is addressed",
+      "keywords": ["machine guard", "moving parts", "pinch point", "rotating equipment", "guarding"],
+      "severity_if_missing": "high"
+    },
+    {
+      "category": "Training & Documentation",
+      "requirement": "Operator training or competency requirement is specified",
+      "keywords": ["trained personnel", "competent person", "authorized personnel", "training requirement", "certified operator"],
+      "severity_if_missing": "medium"
+    },
+    {
+      "category": "Training & Documentation",
+      "requirement": "Document revision history / approval signature is present",
+      "keywords": ["revision", "rev.", "approved by", "prepared by", "document control", "effective date"],
+      "severity_if_missing": "low"
+    },
+    {
+      "category": "Risk Assessment",
+      "requirement": "A risk assessment or hazard identification step is referenced",
+      "keywords": ["risk assessment", "hazard identification", "hira", "job safety analysis", "jsa"],
+      "severity_if_missing": "high"
+    }
+  ]
+}

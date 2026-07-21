@@ -1,0 +1,37 @@
+STANDARD OPERATING PROCEDURE
+Document: SOP-CSE-004 | Confined Space Entry - Utility Tanks
+Revision: Rev. 4 | Effective Date: 2026-01-15 | Approved by: Chief Safety Officer
+
+1. PURPOSE
+This procedure defines the safe entry process for confined space work inside utility
+storage tanks and pits.
+
+2. PERSONAL PROTECTIVE EQUIPMENT (PPE)
+All personnel must wear a safety helmet, safety goggles, hand gloves, and safety shoes
+(steel-toe) before approaching the work area. A full-body harness is mandatory for tank entry.
+
+3. CONFINED SPACE ENTRY
+An entry permit must be issued by the shift supervisor. Atmospheric testing (oxygen level,
+LEL, H2S) must be performed and logged before entry, and a gas test must be repeated every
+15 minutes for the duration of the work.
+
+4. LOCKOUT-TAGOUT (LOTO)
+All connected lines and rotating equipment must be isolated using the lockout/tagout
+procedure per LOTO-STD-01 before entry. De-energize all electrical sources feeding the tank.
+
+5. HOT WORK
+If welding or any spark-generating activity is required inside the tank, a hot work permit
+is mandatory and a dedicated fire watch with a fire extinguisher must be present.
+
+6. EMERGENCY RESPONSE
+Emergency contact numbers for the control room and site clinic are posted at the tank
+entrance. In case of incident, use the assembly point near Gate 2 and follow the
+evacuation procedure. A trained first-aider must be on standby.
+
+7. RISK ASSESSMENT
+A job safety analysis (JSA) must be completed and reviewed before every entry.
+
+8. TRAINING
+Only trained personnel certified in confined space entry may perform this task.
+
+Document control: this SOP is reviewed annually. Prepared by: HSE Department.

@@ -1,0 +1,14 @@
+P&ID Summary - PUMP-201, Revision C
+Zone B Utilities, Line 14A
+
+PUMP-201 is a centrifugal pump rated for 45 m3/hr at 30m head, driven by a 15kW induction
+motor (MTR tag not applicable, integral drive). Suction is fed from Tank TK-08 via Line 14A
+through control valve VLV-2214. Discharge feeds the utility header toward the boiler house.
+
+OEM specification calls for bearing lubrication (grease type EP2) every 2,000 operating
+hours, using sealed high-temperature bearing part number BRG-6205-HT. A generic-grade
+bearing must not be substituted, as it is rated for lower thermal tolerance and has been
+linked to premature failure in similar duty applications.
+
+Isolation points: manual isolation valve upstream of VLV-2214, and electrical isolation at
+local MCC panel MCC-B3, breaker 14.

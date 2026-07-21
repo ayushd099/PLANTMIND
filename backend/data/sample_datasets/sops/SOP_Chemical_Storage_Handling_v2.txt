@@ -1,0 +1,19 @@
+SAFE HANDLING PROCEDURE
+Document: SOP-CHEM-011 | Chemical Storage Tank Handling
+Revision Rev.2 | Approved by: Plant Manager
+
+1. Material Safety Data Sheet (MSDS) for each stored chemical must be available at the
+   tank farm office and reviewed before any transfer operation.
+
+2. PPE: Chemical-resistant gloves, safety goggles, and respirator are mandatory when
+   handling corrosive or volatile substances.
+
+3. Spill containment trays must be inspected weekly. In case of spill, use the
+   designated spill kit and follow the disposal procedure for hazardous waste.
+
+4. Fire extinguisher (dry chemical type) must be mounted within 10 meters of the tank farm.
+
+5. Training: Only competent persons who have completed chemical handling training may
+   operate the transfer pumps.
+
+6. Risk assessment (HIRA) for this area was last conducted in 2025 and is due for renewal.

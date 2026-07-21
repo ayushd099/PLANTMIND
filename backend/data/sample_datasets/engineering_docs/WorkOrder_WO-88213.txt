@@ -1,0 +1,12 @@
+Work Order WO-88213
+Equipment: PUMP-201 | Date: 2026-06-11 | Technician: R. Sharma
+Type: Corrective Maintenance
+
+Description: Pump bearing seized during routine operation. Excessive vibration was noted
+by the shift operator approximately 6 hours before failure but was not escalated.
+
+Action Taken: Replaced bearing using standard stock (grade 6205, generic, non-OEM-spec).
+Downtime recorded: 4.5 hours. Pump realigned and returned to service.
+
+Note: This is the second bearing failure recorded for PUMP-201 in the last 7 months.
+Recommend reliability review of lubrication interval and bearing part specification.

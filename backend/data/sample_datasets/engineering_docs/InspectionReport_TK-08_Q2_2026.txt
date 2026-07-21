@@ -1,0 +1,13 @@
+Inspection Report - Storage Tank TK-08
+Inspection Type: Quarterly Ultrasonic Thickness (UT) Survey
+Inspector: A. Verma | Date: 2026-06-02
+
+Findings: Wall thickness measured at 8 grid points around the tank shell. Average reading
+6.1mm, down from 6.3mm in the Q1 2026 survey and 6.6mm one year ago. This corresponds to
+an estimated corrosion rate of approximately 0.4mm/year.
+
+The internal alert threshold for this tank class is 5.5mm. At the current corrosion rate,
+the tank is projected to reach the alert threshold within approximately 18 months.
+
+Recommendation: Schedule a targeted UT thickness survey in Q4 2026 and flag this tank for
+the next OISD-STD-118 compliance review cycle. No immediate repair required at this time.
